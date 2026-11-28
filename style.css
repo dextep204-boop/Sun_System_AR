@@ -1,0 +1,36 @@
+
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: black;
+}
+
+.info {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+
+    color: white;
+    background: rgba(0, 0, 0, 0.7);
+
+    padding: 15px 25px;
+    border: 1px solid #536dfe;
+    border-radius: 12px;
+
+    box-shadow: 0 0 20px rgba(83, 109, 254, 0.3);
+
+    pointer-events: none;
+}
+
+h1 {
+    color: #ffcc00;
+    margin-top: 0;
+    font-size: 26px;
+}
+
+p {
+    font-size: 14px;
+    margin: 8px 0;
+}

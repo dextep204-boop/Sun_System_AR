@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сонячна система</title>
+
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="info">
+        <h1>Сонячна система</h1>
+        <p>Інтерактивна навчальна 3D-модель</p>
+        <p>W, A, S, D — переміщення, миша — огляд</p>
+    </div>
+
+    <a-scene>
+
+        <a-assets>
+            <img id="sun" src="textures/sun.jpg">
+            <img id="mercury" src="textures/mercury.jpg">
+            <img id="venus" src="textures/venus_atmosphere.jpg">
+            <img id="earth" src="textures/earth.jpg">
+            <img id="mars" src="textures/mars.jpg">
+            <img id="jupiter" src="textures/jupiter.jpg">
+            <img id="saturn" src="textures/saturn.jpg">
+            <img id="uranus" src="textures/uranus.jpg">
+            <img id="neptune" src="textures/neptune.jpg">
+            <img id="saturn-ring" src="textures/saturn_ring_alpha.png">
+            <img id="space" src="textures/stars_milky_way.jpg">
+        </a-assets>
+
+        <a-sky src="#space"></a-sky>
+
+        <a-light type="ambient" intensity="0.8"></a-light>
+        <a-light type="point" position="0 0 0"
+                 intensity="2" distance="30"></a-light>
+
+        <a-entity position="0 16 22" rotation="-35 0 0">
+            <a-camera></a-camera>
+        </a-entity>
+
+        <a-entity id="solar-system">
+
+            <a-sphere
+                radius="1.3"
+                src="#sun"
+                material="shader: flat"
+                animation="property: rotation;
+                           to: 0 360 0;
+                           dur: 25000;
+                           loop: true;
+                           easing: linear">
+            </a-sphere>
+
+        </a-entity>
+
+    </a-scene>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
