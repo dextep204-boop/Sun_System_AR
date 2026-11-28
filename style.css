@@ -34,3 +34,42 @@ p {
     font-size: 14px;
     margin: 8px 0;
 }
+.navigation {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    background: #2448a0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    background: #536dfe;
+    box-shadow: 0 0 15px #536dfe;
+}
+
+@media (max-width: 600px) {
+    .navigation {
+        top: auto;
+        bottom: 20px;
+        left: 10px;
+        right: 10px;
+        justify-content: center;
+    }
+
+    .navigation a {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
