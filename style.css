@@ -38,7 +38,8 @@ p {
     position: fixed;
     top: 20px;
     right: 20px;
-    z-index: 9999;
+    z-index: 999999 !important;
+    pointer-events: auto !important;
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
@@ -72,4 +73,12 @@ p {
         font-size: 12px;
         padding: 10px;
     }
+    a-scene {
+    z-index: 0 !important;
+}
+
+.navigation a {
+    display: inline-block;
+    pointer-events: auto !important;
+}
 }
